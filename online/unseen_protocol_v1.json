@@ -1,0 +1,35 @@
+{
+  "protocol_version": "unseen-v1-service-hang",
+  "frozen_before_execution": true,
+  "data_usage": "unseen_fault_generalization_not_for_training",
+  "data_role": "unseen_v1",
+  "seed_base": 20276000,
+  "topologies": ["tree", "asymmetric"],
+  "replicates": [0, 1, 2],
+  "train_replicates": [],
+  "calibration_replicates": [],
+  "single_faults": [
+    "service-hang",
+    "hang-loss",
+    "hang-congestion",
+    "hang-route"
+  ],
+  "composite_cases": [],
+  "target_control_pairs": [
+    ["h1", "h2"],
+    ["h3", "h4"],
+    ["h5", "h6"]
+  ],
+  "background_mbps": 0,
+  "background_mbps_by_replicate": {
+    "0": 0,
+    "1": 25,
+    "2": 75
+  },
+  "execution_prefilter": "syntax",
+  "candidate_source": "deterministic_rule_online_v1",
+  "candidate_origin": "natural",
+  "reference_episodes_in_outcome_denominator": false,
+  "abort_on": ["missing_summary", "cleanup_failed", "candidate_hash_mismatch"],
+  "notes": "4类未见服务挂起故障×2种服务器布局×3档背景负载，共24组；规则候选与LLM候选同条件对比，用于检验LLM在规则未覆盖故障上的泛化。"
+}

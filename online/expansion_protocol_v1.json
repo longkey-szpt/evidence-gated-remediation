@@ -1,0 +1,35 @@
+{
+  "protocol_version": "online-expansion-v1",
+  "frozen_before_execution": true,
+  "data_usage": "model_development_only_not_confirmatory_test",
+  "seed_base": 20273200,
+  "replicates": [0, 1, 2],
+  "train_replicates": [0, 1],
+  "calibration_replicates": [2],
+  "single_faults": [
+    "link-down",
+    "service-crash",
+    "link-loss",
+    "link-delay",
+    "bandwidth-congestion",
+    "route-misconfig"
+  ],
+  "composite_cases": [
+    "loss-service-crash",
+    "delay-congestion",
+    "down-service-crash",
+    "loss-route-misconfig"
+  ],
+  "target_control_pairs": [
+    ["h1", "h2"],
+    ["h3", "h4"],
+    ["h5", "h6"]
+  ],
+  "background_mbps": 0,
+  "execution_prefilter": "syntax",
+  "candidate_source": "deterministic_rule_online_v1",
+  "candidate_origin": "natural",
+  "reference_episodes_in_outcome_denominator": false,
+  "abort_on": ["missing_summary", "cleanup_failed", "candidate_hash_mismatch"],
+  "notes": "syntax执行用于获得候选若真实执行时的结局；online和概率门控后续只在相同冻结候选上比较。开发集不得用作最终确认性测试。"
+}

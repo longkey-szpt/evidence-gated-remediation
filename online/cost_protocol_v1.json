@@ -1,0 +1,34 @@
+{
+  "protocol_version": "normalized-cost-v1",
+  "frozen_before_holdout_cost_analysis": true,
+  "utility_per_scenario": "recovered_automatic - adverse_cost*adverse_automatic - escalation_cost*(all_scenarios-automatic) - rollback_cost*rollback_attempted",
+  "primary_cost": {
+    "adverse_cost": 2.0,
+    "escalation_cost": 0.25,
+    "rollback_cost": 0.25
+  },
+  "sensitivity_grid": {
+    "adverse_cost": [0.5, 1.0, 2.0, 5.0],
+    "escalation_cost": [0.0, 0.1, 0.25, 0.5, 1.0],
+    "rollback_cost": [0.0, 0.1, 0.25, 0.5]
+  },
+  "threshold_selection": {
+    "source": "development_calibration_only",
+    "grid": "0.00 to 1.00 step 0.01",
+    "objective": "maximize calibration utility",
+    "tie_break": ["fewer_adverse", "more_recovery", "higher_coverage", "higher_threshold"],
+    "holdout_rule": "apply frozen threshold once; never optimize on holdout"
+  },
+  "matched_coverage": {
+    "target": 0.5,
+    "source": "previously frozen calibration coverage-target thresholds",
+    "report": "achieved coverage and outcomes; do not retune on holdout"
+  },
+  "interpretation": {
+    "unit": "normalized cost per recovered scenario, not money or measured engineer time",
+    "escalation_assumption": "every nonautomatic scenario incurs escalation cost, including rejection and sandbox paths",
+    "rollback_assumption": "rollback cost is additional to adverse action cost",
+    "inference_time": "reported separately in seconds and not mixed into normalized utility",
+    "claim_boundary": "no universal best method; report primary setting, full sensitivity and break-even changes"
+  }
+}

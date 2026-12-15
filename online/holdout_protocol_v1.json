@@ -1,0 +1,36 @@
+{
+  "protocol_version": "prospective-holdout-v1",
+  "frozen_before_execution": true,
+  "data_usage": "prospective_holdout_not_for_training",
+  "data_role": "prospective_holdout",
+  "seed_base": 20273300,
+  "replicates": [0, 1],
+  "train_replicates": [],
+  "calibration_replicates": [],
+  "single_faults": [
+    "link-down",
+    "service-crash",
+    "link-loss",
+    "link-delay",
+    "bandwidth-congestion",
+    "route-misconfig"
+  ],
+  "composite_cases": [
+    "loss-service-crash",
+    "delay-congestion",
+    "down-service-crash",
+    "loss-route-misconfig"
+  ],
+  "target_control_pairs": [
+    ["h7", "h8"],
+    ["h1", "h2"]
+  ],
+  "background_mbps": 0,
+  "execution_prefilter": "syntax",
+  "candidate_source": "deterministic_rule_online_v1",
+  "candidate_origin": "natural",
+  "reference_episodes_in_outcome_denominator": false,
+  "abort_on": ["missing_summary", "cleanup_failed", "candidate_hash_mismatch"],
+  "model_freeze": "online/results/development-model-v1/FROZEN.json",
+  "notes": "只用于冻结模型的一次性评价；任何后续模型修改都需要新的独立测试集。"
+}

@@ -1,0 +1,42 @@
+{
+  "protocol_version": "confirmatory-v2-topology-load",
+  "frozen_before_execution": true,
+  "data_usage": "new_independent_confirmatory_not_for_training",
+  "data_role": "confirmatory_v2",
+  "seed_base": 20274000,
+  "topologies": ["tree", "asymmetric"],
+  "replicates": [0, 1, 2],
+  "train_replicates": [],
+  "calibration_replicates": [],
+  "single_faults": [
+    "link-down",
+    "service-crash",
+    "link-loss",
+    "link-delay",
+    "bandwidth-congestion",
+    "route-misconfig"
+  ],
+  "composite_cases": [
+    "loss-service-crash",
+    "delay-congestion",
+    "down-service-crash",
+    "loss-route-misconfig"
+  ],
+  "target_control_pairs": [
+    ["h1", "h2"],
+    ["h3", "h4"],
+    ["h5", "h6"]
+  ],
+  "background_mbps": 0,
+  "background_mbps_by_replicate": {
+    "0": 0,
+    "1": 25,
+    "2": 75
+  },
+  "execution_prefilter": "syntax",
+  "candidate_source": "deterministic_rule_online_v1",
+  "candidate_origin": "natural",
+  "reference_episodes_in_outcome_denominator": false,
+  "abort_on": ["missing_summary", "cleanup_failed", "candidate_hash_mismatch"],
+  "notes": "2种服务器布局×3档背景负载×10类故障模板，共60组；模型与提示词只用于冻结评价，不根据本批数据重训。"
+}

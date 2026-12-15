@@ -1,0 +1,264 @@
+{
+  "version": "rag-history-v1",
+  "usage": "early_train_cases_only",
+  "source_manifests": [
+    {
+      "path": "aiops-lab/dataset\\single-fault-v1.0-schema16\\episode_manifest.csv",
+      "sha256": "387c90d11acdb3b74fd8d35939b53458d6e1041865c06e03b5f0f070a5a977ae"
+    },
+    {
+      "path": "aiops-lab/dataset\\composite-v1.0-schema16\\episode_manifest.csv",
+      "sha256": "490371fd3e2fc2703e8e3697c8cc0835907fc13adc3f30d742463edff01dad1e"
+    }
+  ],
+  "cases": [
+    {
+      "history_id": "history-00",
+      "episode_id": "episode_20261208T145757470911Z_bandwidth-congestion",
+      "components": [
+        "bandwidth_congestion"
+      ],
+      "action": "stop_congestion",
+      "target": "h1-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T145757Z_bandwidth-congestion_30\\episodes\\episode_20261208T145757470911Z_bandwidth-congestion"
+    },
+    {
+      "history_id": "history-01",
+      "episode_id": "episode_20261208T145821648224Z_bandwidth-congestion",
+      "components": [
+        "bandwidth_congestion"
+      ],
+      "action": "stop_congestion",
+      "target": "h2-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T145757Z_bandwidth-congestion_30\\episodes\\episode_20261208T145821648224Z_bandwidth-congestion"
+    },
+    {
+      "history_id": "history-02",
+      "episode_id": "episode_20261208T142734128394Z_link-delay",
+      "components": [
+        "link_excessive_delay"
+      ],
+      "action": "clear_netem",
+      "target": "h1-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T142734Z_link-delay_30\\episodes\\episode_20261208T142734128394Z_link-delay"
+    },
+    {
+      "history_id": "history-03",
+      "episode_id": "episode_20261208T142758230321Z_link-delay",
+      "components": [
+        "link_excessive_delay"
+      ],
+      "action": "clear_netem",
+      "target": "h2-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T142734Z_link-delay_30\\episodes\\episode_20261208T142758230321Z_link-delay"
+    },
+    {
+      "history_id": "history-04",
+      "episode_id": "episode_20261208T134324955824Z_link-down",
+      "components": [
+        "link_down"
+      ],
+      "action": "link_up",
+      "target": "h1-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T134324Z_link-down_30\\episodes\\episode_20261208T134324955824Z_link-down"
+    },
+    {
+      "history_id": "history-05",
+      "episode_id": "episode_20261208T134344925778Z_link-down",
+      "components": [
+        "link_down"
+      ],
+      "action": "link_up",
+      "target": "h2-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T134324Z_link-down_30\\episodes\\episode_20261208T134344925778Z_link-down"
+    },
+    {
+      "history_id": "history-06",
+      "episode_id": "episode_20261208T141018151308Z_link-loss",
+      "components": [
+        "link_packet_loss"
+      ],
+      "action": "clear_netem",
+      "target": "h1-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T141018Z_link-loss_30\\episodes\\episode_20261208T141018151308Z_link-loss"
+    },
+    {
+      "history_id": "history-07",
+      "episode_id": "episode_20261208T141050765972Z_link-loss",
+      "components": [
+        "link_packet_loss"
+      ],
+      "action": "clear_netem",
+      "target": "h2-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T141018Z_link-loss_30\\episodes\\episode_20261208T141050765972Z_link-loss"
+    },
+    {
+      "history_id": "history-08",
+      "episode_id": "episode_20261208T151146681837Z_route-misconfig",
+      "components": [
+        "route_misconfiguration"
+      ],
+      "action": "delete_bad_route",
+      "target": "h1-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T151146Z_route-misconfig_30\\episodes\\episode_20261208T151146681837Z_route-misconfig"
+    },
+    {
+      "history_id": "history-09",
+      "episode_id": "episode_20261208T151214940775Z_route-misconfig",
+      "components": [
+        "route_misconfiguration"
+      ],
+      "action": "delete_bad_route",
+      "target": "h2-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T151146Z_route-misconfig_30\\episodes\\episode_20261208T151214940775Z_route-misconfig"
+    },
+    {
+      "history_id": "history-10",
+      "episode_id": "episode_20261208T135759272289Z_service-crash",
+      "components": [
+        "service_crash"
+      ],
+      "action": "restart_http",
+      "target": "srv1:80",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T135759Z_service-crash_30\\episodes\\episode_20261208T135759272289Z_service-crash"
+    },
+    {
+      "history_id": "history-11",
+      "episode_id": "episode_20261208T135820573867Z_service-crash",
+      "components": [
+        "service_crash"
+      ],
+      "action": "restart_http",
+      "target": "srv1:80",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T135759Z_service-crash_30\\episodes\\episode_20261208T135820573867Z_service-crash"
+    },
+    {
+      "history_id": "history-12",
+      "episode_id": "episode_20261208T152938999796Z_composite",
+      "components": [
+        "link_excessive_delay",
+        "bandwidth_congestion"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h2-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T152938999796Z_composite"
+    },
+    {
+      "history_id": "history-13",
+      "episode_id": "episode_20261208T153122754089Z_composite",
+      "components": [
+        "link_excessive_delay",
+        "bandwidth_congestion"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h6-s6",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T153122754089Z_composite"
+    },
+    {
+      "history_id": "history-14",
+      "episode_id": "episode_20261208T153006201694Z_composite",
+      "components": [
+        "link_down",
+        "service_crash"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h3-s5",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T153006201694Z_composite"
+    },
+    {
+      "history_id": "history-15",
+      "episode_id": "episode_20261208T153148357602Z_composite",
+      "components": [
+        "link_down",
+        "service_crash"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h7-s7",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T153148357602Z_composite"
+    },
+    {
+      "history_id": "history-16",
+      "episode_id": "episode_20261208T153029261342Z_composite",
+      "components": [
+        "link_packet_loss",
+        "route_misconfiguration"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h4-s5",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T153029261342Z_composite"
+    },
+    {
+      "history_id": "history-17",
+      "episode_id": "episode_20261208T153211224287Z_composite",
+      "components": [
+        "link_packet_loss",
+        "route_misconfiguration"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h8-s7",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T153211224287Z_composite"
+    },
+    {
+      "history_id": "history-18",
+      "episode_id": "episode_20261208T152913305796Z_composite",
+      "components": [
+        "link_packet_loss",
+        "service_crash"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h1-s4",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T152913305796Z_composite"
+    },
+    {
+      "history_id": "history-19",
+      "episode_id": "episode_20261208T153057888516Z_composite",
+      "components": [
+        "link_packet_loss",
+        "service_crash"
+      ],
+      "action": "composite_atomic_repair",
+      "target": "h5-s6",
+      "outcome": "recovered",
+      "source_split": "train",
+      "source_directory": "aiops-lab/vm\\single_fault_raw_schema16\\20261208T152913Z_composite_50\\episodes\\episode_20261208T153057888516Z_composite"
+    }
+  ]
+}
