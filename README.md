@@ -55,6 +55,15 @@ stage. Model weights must be downloaded separately (see
 The Kubernetes external scenarios use ITBench scenarios 16-20 on Kind v0.27.0
 with Kubernetes v1.32.2.
 
+### Virtual machine image
+
+A ready-to-use Mininet testbed VM (with the environment and dependencies
+required by the `vm/` directory) is available for download:
+
+> Evidence-gated closed-loop network fault remediation - VM
+> Link: https://pan.baidu.com/s/1sYZV7yOOs_l8kJ71YZAeUw?pwd=uerd
+> Extraction code: uerd
+
 ## Layout
 
 - `figures/` — the eight paper figures (also regenerable by `reproduce.py`)

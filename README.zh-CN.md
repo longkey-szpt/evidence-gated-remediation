@@ -43,6 +43,14 @@ python reproduce.py
 
 外部 Kubernetes 阶段使用 ITBench 场景 16–20，Kind v0.27.0，Kubernetes v1.32.2。
 
+### 虚拟机镜像
+
+完整的 Mininet 测试床虚拟机（已配置本仓库 `vm/` 所需环境与依赖）可通过网盘下载：
+
+> 证据门控的网络故障闭环修复-虚拟机
+> 链接：https://pan.baidu.com/s/1sYZV7yOOs_l8kJ71YZAeUw?pwd=uerd
+> 提取码：uerd
+
 ## 目录结构
 
 - `figures/` — 论文八张图（也可由 `reproduce.py` 重新生成）
