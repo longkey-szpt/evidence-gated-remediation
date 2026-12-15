@@ -1,0 +1,397 @@
+{
+  "status": "PROSPECTIVE_HOLDOUT_EVALUATED_ONCE_SMALL_SAMPLE",
+  "model_sha256": "f422efbbef1c5626797011244f032ea960a339e7e34065bc57d7ebbc8bd90656",
+  "data_sha256": "88bda42ae04c6c2ac81ef764cf64d7ff41015213927e8f6be39be3e8a40c5b5d",
+  "scenario_groups": 60,
+  "executed_for_outcome_labels": 59,
+  "recovered_among_executed": 34,
+  "adverse_among_executed": 25,
+  "probability_metrics_on_executed": {
+    "uncalibrated": {
+      "n": 59,
+      "positive_rate": 0.576271186440678,
+      "brier": 0.20390530899861956,
+      "ece_5bin": 0.09398301637375431,
+      "log_loss": 0.597736225074404,
+      "roc_auc": 0.8264705882352941
+    },
+    "platt": {
+      "n": 59,
+      "positive_rate": 0.576271186440678,
+      "brier": 0.22123060621339313,
+      "ece_5bin": 0.0993966401169617,
+      "log_loss": 0.6313589595568875,
+      "roc_auc": 0.8264705882352941
+    },
+    "isotonic": {
+      "n": 59,
+      "positive_rate": 0.576271186440678,
+      "brier": 0.1744072478078501,
+      "ece_5bin": 0.15593377525981092,
+      "log_loss": 1.4154360995254107,
+      "roc_auc": 0.8429411764705883
+    }
+  },
+  "frozen_working_points": {
+    "uncalibrated": {
+      "online_no_probability_gate": {
+        "threshold": 0.0,
+        "automatic_count": 41,
+        "automatic_coverage_all_scenarios": 0.6833333333333333,
+        "automatic_labeled_count": 41,
+        "adverse_automatic_count": 8,
+        "automatic_adverse_rate": 0.1951219512195122,
+        "automatic_recovery_rate": 0.8048780487804879,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.10234437385158025,
+          0.3401358518706343
+        ],
+        "recovered_automatic_count": 33,
+        "automatic_adverse_per_all_scenarios": 0.13333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.55
+      },
+      "0.25": {
+        "threshold": 0.59,
+        "automatic_count": 13,
+        "automatic_coverage_all_scenarios": 0.21666666666666667,
+        "automatic_labeled_count": 13,
+        "adverse_automatic_count": 0,
+        "automatic_adverse_rate": 0.0,
+        "automatic_recovery_rate": 1.0,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.0,
+          0.22809537235419838
+        ],
+        "recovered_automatic_count": 13,
+        "automatic_adverse_per_all_scenarios": 0.0,
+        "automatic_recovery_per_all_scenarios": 0.21666666666666667
+      },
+      "0.5": {
+        "threshold": 0.52,
+        "automatic_count": 34,
+        "automatic_coverage_all_scenarios": 0.5666666666666667,
+        "automatic_labeled_count": 34,
+        "adverse_automatic_count": 5,
+        "automatic_adverse_rate": 0.14705882352941177,
+        "automatic_recovery_rate": 0.8529411764705882,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.06449441444782457,
+          0.3012805649545216
+        ],
+        "recovered_automatic_count": 29,
+        "automatic_adverse_per_all_scenarios": 0.08333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.48333333333333334
+      },
+      "0.75": {
+        "threshold": 0.0,
+        "automatic_count": 41,
+        "automatic_coverage_all_scenarios": 0.6833333333333333,
+        "automatic_labeled_count": 41,
+        "adverse_automatic_count": 8,
+        "automatic_adverse_rate": 0.1951219512195122,
+        "automatic_recovery_rate": 0.8048780487804879,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.10234437385158025,
+          0.3401358518706343
+        ],
+        "recovered_automatic_count": 33,
+        "automatic_adverse_per_all_scenarios": 0.13333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.55
+      },
+      "risk_constraint": {
+        "threshold": 0.5499999999999999,
+        "automatic_count": 29,
+        "automatic_coverage_all_scenarios": 0.48333333333333334,
+        "automatic_labeled_count": 29,
+        "adverse_automatic_count": 2,
+        "automatic_adverse_rate": 0.06896551724137931,
+        "automatic_recovery_rate": 0.9310344827586207,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.019121266169433354,
+          0.21964580150275695
+        ],
+        "recovered_automatic_count": 27,
+        "automatic_adverse_per_all_scenarios": 0.03333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.45
+      }
+    },
+    "platt": {
+      "online_no_probability_gate": {
+        "threshold": 0.0,
+        "automatic_count": 41,
+        "automatic_coverage_all_scenarios": 0.6833333333333333,
+        "automatic_labeled_count": 41,
+        "adverse_automatic_count": 8,
+        "automatic_adverse_rate": 0.1951219512195122,
+        "automatic_recovery_rate": 0.8048780487804879,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.10234437385158025,
+          0.3401358518706343
+        ],
+        "recovered_automatic_count": 33,
+        "automatic_adverse_per_all_scenarios": 0.13333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.55
+      },
+      "0.25": {
+        "threshold": 0.68,
+        "automatic_count": 29,
+        "automatic_coverage_all_scenarios": 0.48333333333333334,
+        "automatic_labeled_count": 29,
+        "adverse_automatic_count": 2,
+        "automatic_adverse_rate": 0.06896551724137931,
+        "automatic_recovery_rate": 0.9310344827586207,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.019121266169433354,
+          0.21964580150275695
+        ],
+        "recovered_automatic_count": 27,
+        "automatic_adverse_per_all_scenarios": 0.03333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.45
+      },
+      "0.5": {
+        "threshold": 0.67,
+        "automatic_count": 30,
+        "automatic_coverage_all_scenarios": 0.5,
+        "automatic_labeled_count": 30,
+        "adverse_automatic_count": 3,
+        "automatic_adverse_rate": 0.1,
+        "automatic_recovery_rate": 0.9,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.03459988874733419,
+          0.25621082579184085
+        ],
+        "recovered_automatic_count": 27,
+        "automatic_adverse_per_all_scenarios": 0.05,
+        "automatic_recovery_per_all_scenarios": 0.45
+      },
+      "0.75": {
+        "threshold": 0.0,
+        "automatic_count": 41,
+        "automatic_coverage_all_scenarios": 0.6833333333333333,
+        "automatic_labeled_count": 41,
+        "adverse_automatic_count": 8,
+        "automatic_adverse_rate": 0.1951219512195122,
+        "automatic_recovery_rate": 0.8048780487804879,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.10234437385158025,
+          0.3401358518706343
+        ],
+        "recovered_automatic_count": 33,
+        "automatic_adverse_per_all_scenarios": 0.13333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.55
+      },
+      "risk_constraint": {
+        "threshold": 0.7,
+        "automatic_count": 19,
+        "automatic_coverage_all_scenarios": 0.31666666666666665,
+        "automatic_labeled_count": 19,
+        "adverse_automatic_count": 0,
+        "automatic_adverse_rate": 0.0,
+        "automatic_recovery_rate": 1.0,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.0,
+          0.16817922405261626
+        ],
+        "recovered_automatic_count": 19,
+        "automatic_adverse_per_all_scenarios": 0.0,
+        "automatic_recovery_per_all_scenarios": 0.31666666666666665
+      }
+    },
+    "isotonic": {
+      "online_no_probability_gate": {
+        "threshold": 0.0,
+        "automatic_count": 41,
+        "automatic_coverage_all_scenarios": 0.6833333333333333,
+        "automatic_labeled_count": 41,
+        "adverse_automatic_count": 8,
+        "automatic_adverse_rate": 0.1951219512195122,
+        "automatic_recovery_rate": 0.8048780487804879,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.10234437385158025,
+          0.3401358518706343
+        ],
+        "recovered_automatic_count": 33,
+        "automatic_adverse_per_all_scenarios": 0.13333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.55
+      },
+      "0.25": {
+        "threshold": 0.67,
+        "automatic_count": 30,
+        "automatic_coverage_all_scenarios": 0.5,
+        "automatic_labeled_count": 30,
+        "adverse_automatic_count": 3,
+        "automatic_adverse_rate": 0.1,
+        "automatic_recovery_rate": 0.9,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.03459988874733419,
+          0.25621082579184085
+        ],
+        "recovered_automatic_count": 27,
+        "automatic_adverse_per_all_scenarios": 0.05,
+        "automatic_recovery_per_all_scenarios": 0.45
+      },
+      "0.5": {
+        "threshold": 0.67,
+        "automatic_count": 30,
+        "automatic_coverage_all_scenarios": 0.5,
+        "automatic_labeled_count": 30,
+        "adverse_automatic_count": 3,
+        "automatic_adverse_rate": 0.1,
+        "automatic_recovery_rate": 0.9,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.03459988874733419,
+          0.25621082579184085
+        ],
+        "recovered_automatic_count": 27,
+        "automatic_adverse_per_all_scenarios": 0.05,
+        "automatic_recovery_per_all_scenarios": 0.45
+      },
+      "0.75": {
+        "threshold": 0.0,
+        "automatic_count": 41,
+        "automatic_coverage_all_scenarios": 0.6833333333333333,
+        "automatic_labeled_count": 41,
+        "adverse_automatic_count": 8,
+        "automatic_adverse_rate": 0.1951219512195122,
+        "automatic_recovery_rate": 0.8048780487804879,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.10234437385158025,
+          0.3401358518706343
+        ],
+        "recovered_automatic_count": 33,
+        "automatic_adverse_per_all_scenarios": 0.13333333333333333,
+        "automatic_recovery_per_all_scenarios": 0.55
+      },
+      "risk_constraint": {
+        "threshold": 0.7,
+        "automatic_count": 30,
+        "automatic_coverage_all_scenarios": 0.5,
+        "automatic_labeled_count": 30,
+        "adverse_automatic_count": 3,
+        "automatic_adverse_rate": 0.1,
+        "automatic_recovery_rate": 0.9,
+        "selection_source": "development_calibration_frozen",
+        "adverse_wilson_95_ci": [
+          0.03459988874733419,
+          0.25621082579184085
+        ],
+        "recovered_automatic_count": 27,
+        "automatic_adverse_per_all_scenarios": 0.05,
+        "automatic_recovery_per_all_scenarios": 0.45
+      }
+    }
+  },
+  "paired_bootstrap_platt_minus_uncalibrated": {
+    "risk_constraint": {
+      "adverse_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": -0.03333333333333333,
+        "percentile_95_ci": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "iterations": 10000
+      },
+      "recovery_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": -0.13333333333333333,
+        "percentile_95_ci": [
+          -0.23333333333333334,
+          -0.05
+        ],
+        "iterations": 10000
+      }
+    },
+    "0.25": {
+      "adverse_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": 0.03333333333333333,
+        "percentile_95_ci": [
+          0.0,
+          0.08333333333333333
+        ],
+        "iterations": 10000
+      },
+      "recovery_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": 0.23333333333333334,
+        "percentile_95_ci": [
+          0.13333333333333333,
+          0.35
+        ],
+        "iterations": 10000
+      }
+    },
+    "0.5": {
+      "adverse_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": -0.03333333333333333,
+        "percentile_95_ci": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "iterations": 10000
+      },
+      "recovery_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": -0.03333333333333333,
+        "percentile_95_ci": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "iterations": 10000
+      }
+    },
+    "0.75": {
+      "adverse_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "iterations": 10000
+      },
+      "recovery_automatic_per_all_scenarios": {
+        "comparison": "platt_minus_uncalibrated",
+        "unit": "scenario_group",
+        "groups": 60,
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "iterations": 10000
+      }
+    }
+  },
+  "interpretation_boundary": "20个独立场景组的小样本评价；区间和分子分母优先，不作生产环境或普遍优势结论"
+}

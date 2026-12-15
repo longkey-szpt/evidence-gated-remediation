@@ -1,0 +1,38 @@
+{
+  "status": "TRAINING_CALIBRATION_LABEL_COUNTS",
+  "label_definition": "y=1 if recovery_verified==True; y=0 if adverse_action==True; rejected candidates excluded from model fitting",
+  "rule": {
+    "source": "dev_expansion_outcomes.csv",
+    "split": {
+      "development_train": {
+        "groups": 20,
+        "recovery": 13,
+        "adverse": 5,
+        "rejected": 2
+      },
+      "development_calibration": {
+        "groups": 10,
+        "recovery": 6,
+        "adverse": 2,
+        "rejected": 2
+      }
+    }
+  },
+  "llm": {
+    "source": "dev_llm_outcomes.csv",
+    "split": {
+      "development_train": {
+        "groups": 20,
+        "recovery": 9,
+        "adverse": 11,
+        "rejected": 0
+      },
+      "development_calibration": {
+        "groups": 10,
+        "recovery": 5,
+        "adverse": 4,
+        "rejected": 1
+      }
+    }
+  }
+}

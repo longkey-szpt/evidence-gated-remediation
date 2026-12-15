@@ -1,0 +1,84 @@
+{
+  "status": "ADVERSE_BREAKDOWN_COMPLETE",
+  "cost_protocol": {
+    "adverse_cost": 2.0,
+    "escalation_cost": 0.25,
+    "rollback_cost": 0.25
+  },
+  "breakdown": {
+    "rule": {
+      "executed": 57,
+      "recovered": 45,
+      "adverse_combined": 13,
+      "partial_recovery": 12,
+      "side_effect_observed": 1,
+      "rollback_attempted": 13,
+      "rollback_succeeded": 13,
+      "rollback_failed": 0,
+      "severe_adverse": 1,
+      "benign_partial": 12,
+      "severe_adverse_rate": 0.017543859649122806
+    },
+    "qwen": {
+      "executed": 59,
+      "recovered": 33,
+      "adverse_combined": 26,
+      "partial_recovery": 18,
+      "side_effect_observed": 5,
+      "rollback_attempted": 18,
+      "rollback_succeeded": 18,
+      "rollback_failed": 0,
+      "severe_adverse": 5,
+      "benign_partial": 18,
+      "severe_adverse_rate": 0.0847457627118644
+    },
+    "glm": {
+      "executed": 43,
+      "recovered": 39,
+      "adverse_combined": 4,
+      "partial_recovery": 4,
+      "side_effect_observed": 0,
+      "rollback_attempted": 4,
+      "rollback_succeeded": 4,
+      "rollback_failed": 0,
+      "severe_adverse": 0,
+      "benign_partial": 4,
+      "severe_adverse_rate": 0.0
+    }
+  },
+  "note": "severe_adverse = executed AND (side_effect OR rollback_failed); benign_partial excludes side effect and rollback failure",
+  "paired": {
+    "qwen_minus_rule_severe_adverse": {
+      "observed_difference": 0.06666666666666667,
+      "percentile_95_ci": [
+        0.016666666666666666,
+        0.13333333333333333
+      ],
+      "bootstrap_p": 0.0318
+    },
+    "qwen_minus_rule_recovery": {
+      "observed_difference": -0.2,
+      "percentile_95_ci": [
+        -0.3,
+        -0.1
+      ],
+      "bootstrap_p": 0.0
+    },
+    "glm_minus_rule_severe_adverse": {
+      "observed_difference": -0.016666666666666666,
+      "percentile_95_ci": [
+        -0.05,
+        0.0
+      ],
+      "bootstrap_p": 0.728
+    },
+    "glm_minus_rule_recovery": {
+      "observed_difference": -0.1,
+      "percentile_95_ci": [
+        -0.23333333333333334,
+        0.03333333333333333
+      ],
+      "bootstrap_p": 0.1882
+    }
+  }
+}

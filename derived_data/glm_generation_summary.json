@@ -1,0 +1,23 @@
+{
+  "status": "GENERATION_COMPLETE",
+  "model": "GLM-4-9B-Chat Q4_K_M",
+  "model_seed": 42,
+  "temperature": 0,
+  "history_version": "rag-history-v1",
+  "parser_note": "reparsed_with_shared_adapter_v2",
+  "responses": 60,
+  "parseable": 60,
+  "syntax_allowed": 38,
+  "online_allowed": 26,
+  "actions": {
+    "composite_atomic_repair": 43,
+    "clear_netem": 6,
+    "stop_congestion": 8,
+    "link_up": 3
+  },
+  "mean_latency_seconds": 1.6352270516605738,
+  "max_single_request_tpm": 35703.129691734925,
+  "truth_filter_applied": false,
+  "execution_pending": true,
+  "source_data": "aiops-lab/online\\results\\llm-confirmatory-v2-glm4"
+}

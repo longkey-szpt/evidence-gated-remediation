@@ -1,0 +1,25 @@
+{
+  "status": "GENERATION_COMPLETE",
+  "model": "Qwen2.5-7B-Instruct Q4_K_M",
+  "model_seed": 42,
+  "temperature": 0,
+  "history_version": "rag-history-v1",
+  "rule_doc_augmented": true,
+  "responses": 60,
+  "new_responses_this_run": 60,
+  "parseable": 60,
+  "syntax_allowed": 59,
+  "online_allowed": 34,
+  "actions": {
+    "link_up": 8,
+    "restart_http": 7,
+    "clear_netem": 33,
+    "stop_congestion": 1,
+    "composite_atomic_repair": 11
+  },
+  "mean_latency_seconds": 1.4396162149971738,
+  "max_single_request_tpm": 50509.47770621438,
+  "truth_filter_applied": false,
+  "execution_pending": true,
+  "source_data": "aiops-lab/online\\results\\confirmatory-v2"
+}

@@ -1,0 +1,73 @@
+{
+  "status": "RULE_DOC_VS_RULE_COMPARISON_COMPLETE",
+  "model": "Qwen2.5-7B-Instruct Q4_K_M + rule library documentation",
+  "candidate_source": "qwen25_7b_rule_doc_online_v1",
+  "scenario_groups": 60,
+  "schema_compliance": {
+    "parseable": 60,
+    "syntax_allowed": 58,
+    "online_allowed": 33,
+    "actions": {
+      "link_up": 7,
+      "restart_http": 7,
+      "clear_netem": 32,
+      "stop_congestion": 1,
+      "composite_atomic_repair": 12,
+      "escalate_or_parse_failure": 1
+    }
+  },
+  "rule_doc_execution": {
+    "executed": 58,
+    "recovered": 33,
+    "adverse": 25,
+    "status_counts": {
+      "recovered": 33,
+      "recovery_verification_failed": 25,
+      "candidate_rejected": 2
+    }
+  },
+  "rule_execution": {
+    "recovered": 45,
+    "adverse": 13
+  },
+  "paired": {
+    "both_recovered": 33,
+    "rule_only_recovered": 12,
+    "rule_doc_only_recovered": 0,
+    "neither_recovered": 15,
+    "rule_doc_only_scenarios": [],
+    "rule_only_scenarios": [
+      "expand-04-tree-bandwidth-congestion-r0",
+      "expand-05-tree-route-misconfig-r0",
+      "expand-14-tree-bandwidth-congestion-r1",
+      "expand-15-tree-route-misconfig-r1",
+      "expand-24-tree-bandwidth-congestion-r2",
+      "expand-25-tree-route-misconfig-r2",
+      "expand-34-asymmetric-bandwidth-congestion-r0",
+      "expand-35-asymmetric-route-misconfig-r0",
+      "expand-44-asymmetric-bandwidth-congestion-r1",
+      "expand-45-asymmetric-route-misconfig-r1",
+      "expand-54-asymmetric-bandwidth-congestion-r2",
+      "expand-55-asymmetric-route-misconfig-r2"
+    ],
+    "recovery_difference_bootstrap": {
+      "observed_difference": -0.2,
+      "percentile_95_ci": [
+        -0.3,
+        -0.1
+      ],
+      "iterations": 10000,
+      "unit": "scenario_group"
+    },
+    "adverse_difference_bootstrap": {
+      "observed_difference": 0.2,
+      "percentile_95_ci": [
+        0.1,
+        0.3
+      ],
+      "iterations": 10000,
+      "unit": "scenario_group"
+    }
+  },
+  "boundary": "rule-doc baseline injects the deterministic evidence-to-component rules into the same frozen prompt; execution and thresholds unchanged"
+}

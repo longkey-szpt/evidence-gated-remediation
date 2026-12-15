@@ -1,0 +1,467 @@
+{
+  "status": "MULTIPLICITY_AND_UTILITY_ROBUSTNESS_COMPLETE",
+  "utility_weight_robustness": {
+    "cost_combos": 80,
+    "rule_optimal_or_tied": 80,
+    "rule_optimal_or_tied_proportion": 1.0,
+    "source_best_counts": {
+      "rule": 180
+    }
+  },
+  "calibration_comparison_family": {
+    "comparisons": 32,
+    "significant_nominal_p05": 0,
+    "significant_bh_fdr_p05": 0,
+    "method": "10000 stratified paired bootstrap two-sided p, Benjamini-Hochberg FDR",
+    "rows": [
+      {
+        "comparison": "rule:platt_minus_uncalibrated:utility",
+        "model": "rule",
+        "method": "platt",
+        "endpoint": "utility",
+        "observed_difference": 0.025,
+        "percentile_95_ci": [
+          -0.03333333333333333,
+          0.0875
+        ],
+        "bootstrap_p": 0.4178,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "rule:platt_minus_uncalibrated:rec",
+        "model": "rule",
+        "method": "platt",
+        "endpoint": "rec",
+        "observed_difference": 0.05,
+        "percentile_95_ci": [
+          0.0,
+          0.11666666666666667
+        ],
+        "bootstrap_p": 0.081,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "rule:platt_minus_uncalibrated:adv",
+        "model": "rule",
+        "method": "platt",
+        "endpoint": "adv",
+        "observed_difference": 0.016666666666666666,
+        "percentile_95_ci": [
+          0.0,
+          0.05
+        ],
+        "bootstrap_p": 0.6996,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "rule:platt_minus_uncalibrated:auto",
+        "model": "rule",
+        "method": "platt",
+        "endpoint": "auto",
+        "observed_difference": 0.05,
+        "percentile_95_ci": [
+          0.0,
+          0.11666666666666667
+        ],
+        "bootstrap_p": 0.081,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "rule:isotonic_minus_uncalibrated:utility",
+        "model": "rule",
+        "method": "isotonic",
+        "endpoint": "utility",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "rule:isotonic_minus_uncalibrated:rec",
+        "model": "rule",
+        "method": "isotonic",
+        "endpoint": "rec",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "rule:isotonic_minus_uncalibrated:adv",
+        "model": "rule",
+        "method": "isotonic",
+        "endpoint": "adv",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "rule:isotonic_minus_uncalibrated:auto",
+        "model": "rule",
+        "method": "isotonic",
+        "endpoint": "auto",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:platt_minus_uncalibrated:utility",
+        "model": "llm",
+        "method": "platt",
+        "endpoint": "utility",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:platt_minus_uncalibrated:rec",
+        "model": "llm",
+        "method": "platt",
+        "endpoint": "rec",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:platt_minus_uncalibrated:adv",
+        "model": "llm",
+        "method": "platt",
+        "endpoint": "adv",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:platt_minus_uncalibrated:auto",
+        "model": "llm",
+        "method": "platt",
+        "endpoint": "auto",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:isotonic_minus_uncalibrated:utility",
+        "model": "llm",
+        "method": "isotonic",
+        "endpoint": "utility",
+        "observed_difference": -0.020833333333333332,
+        "percentile_95_ci": [
+          -0.0625,
+          0.0
+        ],
+        "bootstrap_p": 0.695,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:isotonic_minus_uncalibrated:rec",
+        "model": "llm",
+        "method": "isotonic",
+        "endpoint": "rec",
+        "observed_difference": -0.016666666666666666,
+        "percentile_95_ci": [
+          -0.05,
+          0.0
+        ],
+        "bootstrap_p": 0.695,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:isotonic_minus_uncalibrated:adv",
+        "model": "llm",
+        "method": "isotonic",
+        "endpoint": "adv",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "llm:isotonic_minus_uncalibrated:auto",
+        "model": "llm",
+        "method": "isotonic",
+        "endpoint": "auto",
+        "observed_difference": -0.016666666666666666,
+        "percentile_95_ci": [
+          -0.05,
+          0.0
+        ],
+        "bootstrap_p": 0.695,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:platt_minus_uncalibrated:utility",
+        "model": "mixed_rule",
+        "method": "platt",
+        "endpoint": "utility",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:platt_minus_uncalibrated:rec",
+        "model": "mixed_rule",
+        "method": "platt",
+        "endpoint": "rec",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:platt_minus_uncalibrated:adv",
+        "model": "mixed_rule",
+        "method": "platt",
+        "endpoint": "adv",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:platt_minus_uncalibrated:auto",
+        "model": "mixed_rule",
+        "method": "platt",
+        "endpoint": "auto",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:isotonic_minus_uncalibrated:utility",
+        "model": "mixed_rule",
+        "method": "isotonic",
+        "endpoint": "utility",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:isotonic_minus_uncalibrated:rec",
+        "model": "mixed_rule",
+        "method": "isotonic",
+        "endpoint": "rec",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:isotonic_minus_uncalibrated:adv",
+        "model": "mixed_rule",
+        "method": "isotonic",
+        "endpoint": "adv",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_rule:isotonic_minus_uncalibrated:auto",
+        "model": "mixed_rule",
+        "method": "isotonic",
+        "endpoint": "auto",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:platt_minus_uncalibrated:utility",
+        "model": "mixed_llm",
+        "method": "platt",
+        "endpoint": "utility",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:platt_minus_uncalibrated:rec",
+        "model": "mixed_llm",
+        "method": "platt",
+        "endpoint": "rec",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:platt_minus_uncalibrated:adv",
+        "model": "mixed_llm",
+        "method": "platt",
+        "endpoint": "adv",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:platt_minus_uncalibrated:auto",
+        "model": "mixed_llm",
+        "method": "platt",
+        "endpoint": "auto",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:isotonic_minus_uncalibrated:utility",
+        "model": "mixed_llm",
+        "method": "isotonic",
+        "endpoint": "utility",
+        "observed_difference": -0.041666666666666664,
+        "percentile_95_ci": [
+          -0.10416666666666667,
+          0.0
+        ],
+        "bootstrap_p": 0.2518,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:isotonic_minus_uncalibrated:rec",
+        "model": "mixed_llm",
+        "method": "isotonic",
+        "endpoint": "rec",
+        "observed_difference": -0.03333333333333333,
+        "percentile_95_ci": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "bootstrap_p": 0.2518,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:isotonic_minus_uncalibrated:adv",
+        "model": "mixed_llm",
+        "method": "isotonic",
+        "endpoint": "adv",
+        "observed_difference": 0.0,
+        "percentile_95_ci": [
+          0.0,
+          0.0
+        ],
+        "bootstrap_p": 1.0,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      },
+      {
+        "comparison": "mixed_llm:isotonic_minus_uncalibrated:auto",
+        "model": "mixed_llm",
+        "method": "isotonic",
+        "endpoint": "auto",
+        "observed_difference": -0.03333333333333333,
+        "percentile_95_ci": [
+          -0.08333333333333333,
+          0.0
+        ],
+        "bootstrap_p": 0.2518,
+        "bh_fdr_adjusted_p": 1.0,
+        "significant_after_bh": false
+      }
+    ]
+  }
+}

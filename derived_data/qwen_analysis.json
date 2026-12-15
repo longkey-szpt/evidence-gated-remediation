@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "usage": [
+    "llm_confirmatory_v2_not_for_training"
+  ],
+  "generated_candidates": 60,
+  "executed_scenario_groups": 60,
+  "complete_expected_groups": true,
+  "parseable": 60,
+  "diagnosis_correct": 33,
+  "action_executed": 59,
+  "recovered": 33,
+  "adverse": 26,
+  "partial_recovery": 18,
+  "rollback_succeeded": 18,
+  "paired_with_rule": {
+    "groups": 60,
+    "both_recovered": 33,
+    "rule_only_recovered": 12,
+    "llm_only_recovered": 0,
+    "neither_recovered": 15,
+    "recovery_difference_llm_minus_rule": -12,
+    "adverse_difference_llm_minus_rule": 13,
+    "rule_only_scenarios": [
+      "expand-04-tree-bandwidth-congestion-r0",
+      "expand-06-tree-loss-service-crash-r0",
+      "expand-14-tree-bandwidth-congestion-r1",
+      "expand-16-tree-loss-service-crash-r1",
+      "expand-24-tree-bandwidth-congestion-r2",
+      "expand-26-tree-loss-service-crash-r2",
+      "expand-34-asymmetric-bandwidth-congestion-r0",
+      "expand-36-asymmetric-loss-service-crash-r0",
+      "expand-44-asymmetric-bandwidth-congestion-r1",
+      "expand-46-asymmetric-loss-service-crash-r1",
+      "expand-54-asymmetric-bandwidth-congestion-r2",
+      "expand-56-asymmetric-loss-service-crash-r2"
+    ]
+  },
+  "online_gate_on_llm_candidates": null,
+  "online_gate_on_rule_candidates": null,
+  "errors": []
+}

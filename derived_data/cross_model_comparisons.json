@@ -1,0 +1,60 @@
+{
+  "status": "CROSS_MODEL_PAIRED_COMPARISONS_COMPLETE",
+  "method": "10000 stratified paired bootstrap, seed 42",
+  "comparisons": [
+    {
+      "comparison": "mixed_rule_minus_rule:utility",
+      "observed_difference": -0.08333333333333333,
+      "percentile_95_ci": [
+        -0.16666666666666666,
+        -0.020833333333333332
+      ],
+      "bootstrap_p": 0.0244
+    },
+    {
+      "comparison": "mixed_rule_minus_rule:recovery",
+      "observed_difference": -0.06666666666666667,
+      "percentile_95_ci": [
+        -0.13333333333333333,
+        -0.016666666666666666
+      ],
+      "bootstrap_p": 0.0244
+    },
+    {
+      "comparison": "mixed_rule_minus_rule:automatic",
+      "observed_difference": -0.06666666666666667,
+      "percentile_95_ci": [
+        -0.13333333333333333,
+        -0.016666666666666666
+      ],
+      "bootstrap_p": 0.0244
+    },
+    {
+      "comparison": "mixed_llm_minus_llm:utility",
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_p": 1.0
+    },
+    {
+      "comparison": "mixed_llm_minus_llm:recovery",
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_p": 1.0
+    },
+    {
+      "comparison": "mixed_llm_minus_llm:automatic",
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "bootstrap_p": 1.0
+    }
+  ]
+}

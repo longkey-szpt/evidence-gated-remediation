@@ -1,0 +1,8 @@
+{
+  "created": true,
+  "context": "kind-aiops-confirmatory",
+  "cluster_info": "Kubernetes control plane is running at https://127.0.0.1:54329\nCoreDNS is running at https://127.0.0.1:54329/api/v1/namespaces/kube-system/services/kube-dns:dns/proxy\n\nTo further debug and diagnose cluster problems, use 'kubectl cluster-info dump'.\n",
+  "docker_server": "29.10.1",
+  "runtime": "Windows Docker Desktop + kind + OpenTelemetry Demo Helm chart",
+  "note": "真实K8s环境，非Mininet替代"
+}

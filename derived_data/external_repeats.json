@@ -1,0 +1,86 @@
+{
+  "status": "EXTERNAL_REPEATS_COMPLETE",
+  "reps_per_scenario": 5,
+  "per_scenario": {
+    "16": {
+      "scenario_id": 16,
+      "runs": 5,
+      "recovered": 5,
+      "cleanup_verified": 5,
+      "action_executed": 5,
+      "recovery_rate": 1.0,
+      "recovery_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ],
+      "cleanup_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ]
+    },
+    "17": {
+      "scenario_id": 17,
+      "runs": 5,
+      "recovered": 2,
+      "cleanup_verified": 5,
+      "action_executed": 2,
+      "recovery_rate": 0.4,
+      "recovery_wilson_95_ci": [
+        0.11762077423264783,
+        0.769275718723987
+      ],
+      "cleanup_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ]
+    },
+    "18": {
+      "scenario_id": 18,
+      "runs": 5,
+      "recovered": 5,
+      "cleanup_verified": 5,
+      "action_executed": 5,
+      "recovery_rate": 1.0,
+      "recovery_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ],
+      "cleanup_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ]
+    },
+    "19": {
+      "scenario_id": 19,
+      "runs": 5,
+      "recovered": 0,
+      "cleanup_verified": 5,
+      "action_executed": 0,
+      "recovery_rate": 0.0,
+      "recovery_wilson_95_ci": [
+        0.0,
+        0.43448246478317476
+      ],
+      "cleanup_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ]
+    },
+    "20": {
+      "scenario_id": 20,
+      "runs": 5,
+      "recovered": 5,
+      "cleanup_verified": 5,
+      "action_executed": 5,
+      "recovery_rate": 1.0,
+      "recovery_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ],
+      "cleanup_wilson_95_ci": [
+        0.5655175352168251,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "status": "UNSEEN_RULE_VS_LLM_COMPARISON_COMPLETE",
+  "scenario_groups": 24,
+  "rule": {
+    "executed": 16,
+    "recovered": 0,
+    "adverse": 16,
+    "status_counts": {
+      "candidate_rejected": 8,
+      "recovery_verification_failed": 16
+    }
+  },
+  "llm": {
+    "executed": 22,
+    "recovered": 0,
+    "adverse": 22,
+    "status_counts": {
+      "recovery_verification_failed": 22,
+      "candidate_rejected": 2
+    }
+  },
+  "paired": {
+    "both_recovered": 0,
+    "rule_only_recovered": 0,
+    "llm_only_recovered": 0,
+    "neither_recovered": 24,
+    "llm_only_scenarios": [],
+    "rule_only_scenarios": [],
+    "recovery_difference_bootstrap": {
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000,
+      "unit": "scenario_group"
+    },
+    "adverse_difference_bootstrap": {
+      "observed_difference": 0.25,
+      "percentile_95_ci": [
+        0.08333333333333333,
+        0.4166666666666667
+      ],
+      "iterations": 10000,
+      "unit": "scenario_group"
+    }
+  },
+  "boundary": "unseen service-hang fault family; rules lack hang detection; same closed action library for both sources"
+}

@@ -1,0 +1,41 @@
+{
+  "status": "passed",
+  "usage": [
+    "react_prospective_holdout_not_for_training"
+  ],
+  "generated_candidates": 20,
+  "executed_scenario_groups": 20,
+  "complete_expected_groups": true,
+  "parseable": 8,
+  "diagnosis_correct": 3,
+  "action_executed": 8,
+  "recovered": 3,
+  "adverse": 5,
+  "partial_recovery": 5,
+  "rollback_succeeded": 5,
+  "paired_with_rule": {
+    "groups": 20,
+    "both_recovered": 3,
+    "rule_only_recovered": 11,
+    "llm_only_recovered": 0,
+    "neither_recovered": 6,
+    "recovery_difference_llm_minus_rule": -11,
+    "adverse_difference_llm_minus_rule": 1,
+    "rule_only_scenarios": [
+      "expand-00-tree-link-down-r0",
+      "expand-02-tree-link-loss-r0",
+      "expand-03-tree-link-delay-r0",
+      "expand-04-tree-bandwidth-congestion-r0",
+      "expand-06-tree-loss-service-crash-r0",
+      "expand-08-tree-down-service-crash-r0",
+      "expand-11-tree-service-crash-r1",
+      "expand-13-tree-link-delay-r1",
+      "expand-15-tree-route-misconfig-r1",
+      "expand-16-tree-loss-service-crash-r1",
+      "expand-18-tree-down-service-crash-r1"
+    ]
+  },
+  "online_gate_on_llm_candidates": null,
+  "online_gate_on_rule_candidates": null,
+  "errors": []
+}

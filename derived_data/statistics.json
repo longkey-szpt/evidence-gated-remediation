@@ -1,0 +1,851 @@
+{
+  "status": "CONFIRMATORY_V2_PAIRED_STATISTICS_COMPLETE",
+  "independent_unit": "scenario_group",
+  "scenario_groups": 60,
+  "reference_episodes_excluded": 60,
+  "unique_seeds": 60,
+  "seed_overlap_with_development_or_holdout": 0,
+  "topology_counts": {
+    "tree": 30,
+    "asymmetric": 30
+  },
+  "background_counts": {
+    "0": 20,
+    "25": 20,
+    "75": 20
+  },
+  "model_and_thresholds": "frozen before confirmatory_v2; no retraining or retuning",
+  "interval_method": "10000 paired bootstrap samples stratified by six topology/load cells; each cell contains all ten fault templates; 95% percentile interval",
+  "multiplicity": "all calibration comparisons are reported as a complete exploratory family; no selected p-value or winner-only claim",
+  "probability_metric_scope": "executed candidates only; not immune to selection effects",
+  "candidate_source_comparison": {
+    "llm_minus_rule_recovery": {
+      "comparison": "llm_minus_rule_recovery",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.2,
+      "percentile_95_ci": [
+        -0.3,
+        -0.1
+      ],
+      "iterations": 10000
+    },
+    "llm_minus_rule_adverse": {
+      "comparison": "llm_minus_rule_adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.21666666666666667,
+      "percentile_95_ci": [
+        0.11666666666666667,
+        0.31666666666666665
+      ],
+      "iterations": 10000
+    }
+  },
+  "model_results": [
+    {
+      "model": "rule",
+      "probability_mapping": "uncalibrated",
+      "threshold": 0.52,
+      "scenarios": 60,
+      "automatic": 33,
+      "coverage": 0.55,
+      "recovered": 33,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        0.0,
+        0.10426999754245206
+      ],
+      "utility_per_scenario": 0.4375
+    },
+    {
+      "model": "rule",
+      "probability_mapping": "platt",
+      "threshold": 0.75,
+      "scenarios": 60,
+      "automatic": 36,
+      "coverage": 0.6,
+      "recovered": 36,
+      "adverse": 1,
+      "adverse_wilson_95_ci": [
+        0.004920407139810443,
+        0.14169718653273855
+      ],
+      "utility_per_scenario": 0.4625
+    },
+    {
+      "model": "rule",
+      "probability_mapping": "isotonic",
+      "threshold": 1.0,
+      "scenarios": 60,
+      "automatic": 33,
+      "coverage": 0.55,
+      "recovered": 33,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        0.0,
+        0.10426999754245206
+      ],
+      "utility_per_scenario": 0.4375
+    },
+    {
+      "model": "llm",
+      "probability_mapping": "uncalibrated",
+      "threshold": 0.56,
+      "scenarios": 60,
+      "automatic": 21,
+      "coverage": 0.35,
+      "recovered": 21,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        -1.3877787807814457e-17,
+        0.154639018924847
+      ],
+      "utility_per_scenario": 0.1875
+    },
+    {
+      "model": "llm",
+      "probability_mapping": "platt",
+      "threshold": 0.61,
+      "scenarios": 60,
+      "automatic": 21,
+      "coverage": 0.35,
+      "recovered": 21,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        -1.3877787807814457e-17,
+        0.154639018924847
+      ],
+      "utility_per_scenario": 0.1875
+    },
+    {
+      "model": "llm",
+      "probability_mapping": "isotonic",
+      "threshold": 1.0,
+      "scenarios": 60,
+      "automatic": 20,
+      "coverage": 0.3333333333333333,
+      "recovered": 20,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        0.0,
+        0.16112515805281938
+      ],
+      "utility_per_scenario": 0.16666666666666666
+    },
+    {
+      "model": "mixed_rule",
+      "probability_mapping": "uncalibrated",
+      "threshold": 0.55,
+      "scenarios": 60,
+      "automatic": 29,
+      "coverage": 0.48333333333333334,
+      "recovered": 29,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        0.0,
+        0.11696979849974075
+      ],
+      "utility_per_scenario": 0.3541666666666667
+    },
+    {
+      "model": "mixed_rule",
+      "probability_mapping": "platt",
+      "threshold": 0.6900000000000001,
+      "scenarios": 60,
+      "automatic": 29,
+      "coverage": 0.48333333333333334,
+      "recovered": 29,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        0.0,
+        0.11696979849974075
+      ],
+      "utility_per_scenario": 0.3541666666666667
+    },
+    {
+      "model": "mixed_rule",
+      "probability_mapping": "isotonic",
+      "threshold": 1.0,
+      "scenarios": 60,
+      "automatic": 29,
+      "coverage": 0.48333333333333334,
+      "recovered": 29,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        0.0,
+        0.11696979849974075
+      ],
+      "utility_per_scenario": 0.3541666666666667
+    },
+    {
+      "model": "mixed_llm",
+      "probability_mapping": "uncalibrated",
+      "threshold": 0.55,
+      "scenarios": 60,
+      "automatic": 21,
+      "coverage": 0.35,
+      "recovered": 21,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        -1.3877787807814457e-17,
+        0.154639018924847
+      ],
+      "utility_per_scenario": 0.1875
+    },
+    {
+      "model": "mixed_llm",
+      "probability_mapping": "platt",
+      "threshold": 0.6900000000000001,
+      "scenarios": 60,
+      "automatic": 21,
+      "coverage": 0.35,
+      "recovered": 21,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        -1.3877787807814457e-17,
+        0.154639018924847
+      ],
+      "utility_per_scenario": 0.1875
+    },
+    {
+      "model": "mixed_llm",
+      "probability_mapping": "isotonic",
+      "threshold": 1.0,
+      "scenarios": 60,
+      "automatic": 19,
+      "coverage": 0.31666666666666665,
+      "recovered": 19,
+      "adverse": 0,
+      "adverse_wilson_95_ci": [
+        0.0,
+        0.16817922405261626
+      ],
+      "utility_per_scenario": 0.14583333333333334
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "comparison": "rule:platt_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.025,
+      "percentile_95_ci": [
+        -0.03333333333333333,
+        0.0875
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:platt_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.05,
+      "percentile_95_ci": [
+        0.0,
+        0.11666666666666667
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:platt_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.016666666666666666,
+      "percentile_95_ci": [
+        0.0,
+        0.05
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:platt_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.05,
+      "percentile_95_ci": [
+        0.0,
+        0.11666666666666667
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:isotonic_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:isotonic_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:isotonic_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:isotonic_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:platt_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:platt_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:platt_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:platt_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:isotonic_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.020833333333333332,
+      "percentile_95_ci": [
+        -0.0625,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:isotonic_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.016666666666666666,
+      "percentile_95_ci": [
+        -0.05,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:isotonic_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:isotonic_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.016666666666666666,
+      "percentile_95_ci": [
+        -0.05,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:platt_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:platt_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:platt_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:platt_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:isotonic_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:isotonic_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:isotonic_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_rule:isotonic_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:platt_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:platt_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:platt_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:platt_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:isotonic_minus_uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.041666666666666664,
+      "percentile_95_ci": [
+        -0.10416666666666667,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:isotonic_minus_uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.03333333333333333,
+      "percentile_95_ci": [
+        -0.08333333333333333,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:isotonic_minus_uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "mixed_llm:isotonic_minus_uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.03333333333333333,
+      "percentile_95_ci": [
+        -0.08333333333333333,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.08333333333333333,
+      "percentile_95_ci": [
+        -0.16666666666666666,
+        -0.020833333333333332
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.06666666666666667,
+      "percentile_95_ci": [
+        -0.13333333333333333,
+        -0.016666666666666666
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.06666666666666667,
+      "percentile_95_ci": [
+        -0.13333333333333333,
+        -0.016666666666666666
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:platt:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.10833333333333334,
+      "percentile_95_ci": [
+        -0.2125,
+        -0.016666666666666666
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:platt:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.11666666666666667,
+      "percentile_95_ci": [
+        -0.2,
+        -0.05
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:platt:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.016666666666666666,
+      "percentile_95_ci": [
+        -0.05,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:platt:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.11666666666666667,
+      "percentile_95_ci": [
+        -0.2,
+        -0.05
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:isotonic:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.08333333333333333,
+      "percentile_95_ci": [
+        -0.16666666666666666,
+        -0.020833333333333332
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:isotonic:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.06666666666666667,
+      "percentile_95_ci": [
+        -0.13333333333333333,
+        -0.016666666666666666
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:isotonic:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "rule:mixed_minus_specific:isotonic:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.06666666666666667,
+      "percentile_95_ci": [
+        -0.13333333333333333,
+        -0.016666666666666666
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:uncalibrated:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:uncalibrated:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:uncalibrated:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:uncalibrated:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:platt:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:platt:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:platt:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:platt:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:isotonic:utility",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.020833333333333332,
+      "percentile_95_ci": [
+        -0.0625,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:isotonic:recovered",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.016666666666666666,
+      "percentile_95_ci": [
+        -0.05,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:isotonic:adverse",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": 0.0,
+      "percentile_95_ci": [
+        0.0,
+        0.0
+      ],
+      "iterations": 10000
+    },
+    {
+      "comparison": "llm:mixed_minus_specific:isotonic:automatic",
+      "unit": "scenario_group",
+      "groups": 60,
+      "observed_difference": -0.016666666666666666,
+      "percentile_95_ci": [
+        -0.05,
+        0.0
+      ],
+      "iterations": 10000
+    }
+  ],
+  "input_sha256": {
+    "online/confirmatory_v2_protocol.json": "5b233267e0507faa99c41e4a891cb06860b91b61c3f75a612acbe66326980329",
+    "online/results/confirmatory-v2/expansion_outcomes.csv": "7424f5ed142b2187f077637d3718ba45b944cc2a55ca0b3f7535c2490ccd833a",
+    "online/results/llm-confirmatory-v2/llm_outcomes.csv": "fb5ecc2ee128a5c9f031ae96fa5ea4d5ac26e6e0d8d40ca6f03eda80a4c734ea",
+    "online/results/confirmatory-v2-analysis/analysis.json": "e70f4a970699c5835e62aa676d9a0a5a0fa5768ec6fb36b1b3fead74e7316021"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "status": "GLM4_VS_RULE_PAIRED_COMPARISON_COMPLETE",
+  "model": "GLM-4-9B-Chat Q4_K_M",
+  "candidate_source": "glm4_9b_chat_rag_online_v1",
+  "scenario_groups": 60,
+  "schema_compliance": {
+    "parseable": 60,
+    "syntax_allowed": 43,
+    "online_allowed": 30,
+    "actions": {
+      "composite_atomic_repair": 42,
+      "clear_netem": 6,
+      "stop_congestion": 8,
+      "link_up": 4
+    }
+  },
+  "glm_execution": {
+    "executed": 43,
+    "recovered": 39,
+    "adverse": 4,
+    "partial_recovery": 4,
+    "side_effect_observed": 0,
+    "status_counts": {
+      "candidate_rejected": 17,
+      "recovered": 39,
+      "recovery_verification_failed": 4
+    }
+  },
+  "rule_execution": {
+    "recovered": 45,
+    "adverse": 13
+  },
+  "paired": {
+    "both_recovered": 33,
+    "rule_only_recovered": 12,
+    "glm_only_recovered": 6,
+    "neither_recovered": 9,
+    "rule_only_scenarios": [
+      "expand-00-tree-link-down-r0",
+      "expand-01-tree-service-crash-r0",
+      "expand-11-tree-service-crash-r1",
+      "expand-12-tree-link-loss-r1",
+      "expand-21-tree-service-crash-r2",
+      "expand-22-tree-link-loss-r2",
+      "expand-31-asymmetric-service-crash-r0",
+      "expand-40-asymmetric-link-down-r1",
+      "expand-41-asymmetric-service-crash-r1",
+      "expand-42-asymmetric-link-loss-r1",
+      "expand-44-asymmetric-bandwidth-congestion-r1",
+      "expand-51-asymmetric-service-crash-r2"
+    ],
+    "glm_only_scenarios": [
+      "expand-09-tree-loss-route-misconfig-r0",
+      "expand-19-tree-loss-route-misconfig-r1",
+      "expand-29-tree-loss-route-misconfig-r2",
+      "expand-39-asymmetric-loss-route-misconfig-r0",
+      "expand-49-asymmetric-loss-route-misconfig-r1",
+      "expand-59-asymmetric-loss-route-misconfig-r2"
+    ],
+    "recovery_difference_bootstrap": {
+      "observed_difference": -0.1,
+      "percentile_95_ci": [
+        -0.23333333333333334,
+        0.03333333333333333
+      ],
+      "iterations": 10000,
+      "unit": "scenario_group"
+    },
+    "adverse_difference_bootstrap": {
+      "observed_difference": -0.15,
+      "percentile_95_ci": [
+        -0.25,
+        -0.06666666666666667
+      ],
+      "iterations": 10000,
+      "unit": "scenario_group"
+    }
+  },
+  "boundary": "same frozen prompt, evidence, thresholds and executor as Qwen2.5-7B run; only the local model differs"
+}

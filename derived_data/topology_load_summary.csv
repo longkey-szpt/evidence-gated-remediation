@@ -1,0 +1,13 @@
+topology,background_mbps,source,scenarios,executed,recovered,adverse,rollback_succeeded
+tree,0,rule,10,9,7,2,2
+tree,0,llm,10,9,5,4,3
+tree,25,rule,10,10,8,3,3
+tree,25,llm,10,10,6,4,3
+tree,75,rule,10,10,8,2,2
+tree,75,llm,10,10,6,4,3
+asymmetric,0,rule,10,9,7,2,2
+asymmetric,0,llm,10,10,5,5,3
+asymmetric,25,rule,10,10,8,2,2
+asymmetric,25,llm,10,10,6,4,3
+asymmetric,75,rule,10,9,7,2,2
+asymmetric,75,llm,10,10,5,5,3
